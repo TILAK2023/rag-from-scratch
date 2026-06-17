@@ -1,0 +1,4 @@
+sentence-transformers>=2.2.0
+qdrant-client>=1.7.0
+numpy>=1.24.0
+google-genai>=0.1.0
